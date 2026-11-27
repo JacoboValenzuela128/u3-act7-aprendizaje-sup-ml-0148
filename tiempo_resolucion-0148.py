@@ -1,10 +1,10 @@
-# Arath Valenzuela NC:0148
 # =====================================================
 # EJEMPLO 55: Predicción de TIEMPO DE PROCESAMIENTO a partir de RESOLUCIÓN
 # Aprendizaje Supervisado - Regresión Lineal
 # =====================================================
 
 # 1️⃣ IMPORTAR LIBRERÍAS
+# Arath Valenzuela NC:0148
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -28,7 +28,7 @@ datos = pd.DataFrame({
     'Tiempo_ms': tiempos
 })
 
-print("📊 Primeros 5 datos:")
+print("📊 Primeros 5 datos: (Arath Valenzuela NC:0148)")
 print(datos.head())
 
 # 3️⃣ SEPARAR EN "ENTRENAMIENTO" Y "PRUEBA"
@@ -54,12 +54,12 @@ r2 = r2_score(y_test, predicciones)
 
 print(f"\n🎯 Error cuadrático medio (MSE): {mse:.2f}")
 print(f"📈 R² (qué tan bien ajusta, 1 es perfecto): {r2:.3f}")
-print(f"📐 Fórmula aprendida: Tiempo = {modelo.intercept_:.2f} + {modelo.coef_[0]:.2f} * Resolución")
+print(f"📐 Fórmula aprendida: Tiempo = {modelo.intercept_:.2f} + {modelo.coef_[0]:.2f} * Resolución (Arath Valenzuela NC:0148)")
 
 # 7️⃣ PREDECIR UN CASO NUEVO
 nueva_resolucion = np.array([[24.0]])  # imagen de 24 Megapíxeles
 tiempo_predicho = modelo.predict(nueva_resolucion)
-print(f"\n🖼️ Para una imagen de 24 MP, el tiempo de procesamiento predicho es: {tiempo_predicho[0]:.2f} ms")
+print(f"\n🖼️ Para una imagen de 24 MP, el tiempo de procesamiento predicho es: {tiempo_predicho[0]:.2f} ms (Arath Valenzuela NC:0148)")
 
 # 8️⃣ VISUALIZAR RESULTADOS
 plt.figure(figsize=(10, 6))
@@ -80,7 +80,7 @@ plt.plot(x_linea, y_linea, color='green', linewidth=2, label='Línea del modelo'
 plt.scatter(24.0, tiempo_predicho, color='orange',
             s=150, marker='*', zorder=5, label='Nueva predicción (24 MP)')
 
-plt.title('⏱️ Predicción de Tiempo de Procesamiento a partir de Resolución', fontsize=14, fontweight='bold')
+plt.title('⏱️ Predicción de Tiempo de Procesamiento a partir de Resolución (Arath Valenzuela NC:0148)', fontsize=14, fontweight='bold')
 plt.xlabel('Resolución (Megapíxeles)')
 plt.ylabel('Tiempo de Procesamiento (ms)')
 plt.legend()

@@ -7,7 +7,7 @@
 ## Paso a paso y resultados obtenidos
 
 1. **Importación de librerías:** Se cargaron `numpy`, `pandas`, `matplotlib`, `seaborn` y `scikit-learn` para el manejo de datos, graficación y entrenamiento del modelo de regresión lineal.
-![alt text](image-1.png)
+![alt text](image.png)
 
 2. **Generación del dataset:** Se simularon 20 imágenes con resoluciones aleatorias entre 2 y 50 Megapíxeles (`X`) y sus respectivos tiempos de procesamiento en milisegundos (`y`).
 ![alt text](image-2.png)
@@ -26,4 +26,7 @@
 ![alt text](image-4.png)
 
 7. **Visualización:** Se generó una gráfica de dispersión mostrando los datos de entrenamiento, los datos de prueba, la línea de regresión aprendida y el punto correspondiente a la nueva predicción.
-![alt text](image.png)
+![alt text](image-1.png)
+
+8. Terminal
+![alt text](image-5.png)
